@@ -1,0 +1,29 @@
+figure_id	question	graphic	check
+POP-01-GWAS-OVERVIEW	群体结构与 GWAS 质控	研究概览与 PCA 组合图	样本过滤和队列分母
+POP-02-PCA-GROUPING	主成分分组	PC 成对散点	分组版本与样本顺序
+POP-03-PCA-COVARIATE	协变量选择	PCA 对照图	候选 PC 和模型依据
+QTL-01-IEQTL-SHARING	SheepGTEx 组织共享	ieQTL 共享图	配对单位、q001 口径
+QTL-02-IEQTL-DETECTABILITY	检出能力	发现数量与检出关系图	组织样本量和来源表
+QTL-03-COLOC-LOCUS	GWAS 与 ieQTL 共定位	区域关联和 LD 图	参考基因组、等位基因与 LD 来源
+QTL-04-COLOC-ATLAS	共定位统计	位点图上游分析	先核对输入和先验再交给 QTL-03
+QTL-05-BULK-QTL-CONTEXT	bulk QTL 背景	并列位点证据	不推断三方共定位
+QTL-06-E5-REGULATORY	E5 调控案例	基因组轨道	仅解释指定区域
+QTL-07-E5-MATCHED	E5 匹配背景	富集统计与对照	随机种子、背景匹配和阈值
+QTL-08-IEQTL-CORRELATION	ieQTL 相关	相关热图	已采用 g1-g1 展示
+QTL-09-IEGENE-UPSET	ieGene 交集	UpSet 图	统一基因与信号计数单位
+QTL-10-CIRCOS	基因层面组织关联	Circos 图	连线单位与组织排序
+SC-01-TISSUE-BRIDGE	跨物种组织映射	相关矩阵计算	表达层与同源基因版本
+SC-02-CELLTYPE-BRIDGE	跨物种细胞映射	相关矩阵计算	先对齐细胞类型标签
+SC-03-TISSUE-PANEL-A	跨物种组织关系	可编辑组织桥接图	核对 SC-01 数据与标签
+SC-04-CROSSSPECIES-PANEL-B	跨物种主图	可编辑组合图	确认筛选规则和坐标
+SC-05-HUMAN-LINEAGE	人类谱系疾病关联	紧凑热图	核对疾病子集
+SC-06-HUMAN-CELLTYPE	人类细胞类型关联	疾病与细胞热图	区分原始 P 与 FDR
+SC-07-SHEEP-LINEAGE	绵羊细胞谱系	细胞类型热图	校正范围及标签
+SC-08-PSORIASIS-PANEL	银屑病表达案例	降维与小提琴组合图	固定数据集和特征
+SC-09-PSORIASIS-PCC	银屑病同源表达	PCC 图	稳定同源基因定义
+SC-10-AD-GO-ALLUVIAL	AD 功能富集	GO 河流图	采用清单指定版本
+SC-11-ASTHMA-CASE	哮喘案例	肺和气道组合图	复核最终入选面板
+SC-12-FIGURE-ASSEMBLY	跨物种版面	主图拼版	逐个验证原始面板
+ML-01-VALIDATION-REPORT	机器学习评估	回归预测与分类混淆矩阵	训练测试划分与指标
+OPS-01-WGS-TERMINAL	WGS 状态展示	终端快照	历史展示限定
+OPS-02-WGS-STAGE-REPORT	WGS 阶段汇总	进度报告	重新核对日期和 QC 数量
