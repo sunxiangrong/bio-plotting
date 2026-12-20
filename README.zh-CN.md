@@ -7,6 +7,10 @@
 
 沉淀自多组织遗传调控图谱（**SheepGTEx**、**SheepEpimap**）、单细胞图谱（**SheepCA**）及跨物种 Post-GWAS 研究的**发表级科研图表索引、统计质控（QA）检查清单与轻量级命令行检索工具**。
 
+作者身份：SheepGTEx — **X. Sun\***（共同第一作者）；SheepEpimap — **X. Sun\*†**（共同第一作者、共同通讯作者）；SheepCA — X. Zhang\*, **X. Sun\***（第二共同第一作者）。
+
+*\* 共同第一作者 · † 共同通讯作者（标注处）。*
+
 ## 目录内容与职责边界
 
 本仓库聚焦**分析完成后的图表选型、统计防错审查与跨项目检索**：
@@ -32,6 +36,6 @@ python3 find_figure.py upset
 - **[`SheepCellAtlas`](https://github.com/sunxiangrong/SheepCellAtlas)** — 绵羊单细胞图谱（`SheepCA`）公开遗传调控与绘图代码库。
 - **个人学术主页** — [https://sunxiangrong.github.io](https://sunxiangrong.github.io)
 
-**联系邮箱：** xiangrong.sun@ucdconnect.ie · sxr3339856719@gmail.com
+**联系邮箱：** [xiangrong.sun@ucdconnect.ie](mailto:xiangrong.sun@ucdconnect.ie) · **GitHub：** [github.com/sunxiangrong](https://github.com/sunxiangrong)
 
 — Xiangrong
