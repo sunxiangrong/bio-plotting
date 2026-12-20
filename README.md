@@ -7,6 +7,10 @@ English | [中文说明](README.zh-CN.md)
 
 Publication figure catalog, statistical QA checklist, and plotting workflow index accumulated across multi-tissue regulatory genomics (**SheepGTEx**, **SheepEpimap**), single-cell trait mapping (**SheepCA**), and cross-species post-GWAS studies.
 
+Authorship context: SheepGTEx — **X. Sun\*** (co-first author); SheepEpimap — **X. Sun\*†** (co-first author and co-corresponding author); SheepCA — X. Zhang\*, **X. Sun\*** (second co-first author).
+
+*\* Equal contribution (co-first authors) · † Corresponding author (co-corresponding author where marked).*
+
 ## Scope & Architecture
 
 This repository covers **figure design, statistical QA guardrails, and retrieval** after upstream data processing:
@@ -32,6 +36,6 @@ python3 find_figure.py upset
 - **[`SheepCellAtlas`](https://github.com/sunxiangrong/SheepCellAtlas)** — Public genetics and figure-generation codebase for the Sheep Cell Atlas (`SheepCA`).
 - **Academic Homepage** — [https://sunxiangrong.github.io](https://sunxiangrong.github.io)
 
-**Contact:** xiangrong.sun@ucdconnect.ie · sxr3339856719@gmail.com
+**Contact:** [xiangrong.sun@ucdconnect.ie](mailto:xiangrong.sun@ucdconnect.ie) · **GitHub:** [github.com/sunxiangrong](https://github.com/sunxiangrong)
 
 — Xiangrong
