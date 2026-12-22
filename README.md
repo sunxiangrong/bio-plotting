@@ -7,9 +7,9 @@ English | [中文说明](README.zh-CN.md)
 
 Publication figure catalog, statistical QA checklist, and plotting workflow index accumulated across multi-tissue regulatory genomics (**SheepGTEx**, **SheepEpimap**), single-cell trait mapping (**SheepCA**), and cross-species post-GWAS studies.
 
-Authorship context: SheepGTEx — **X. Sun\*** (co-first author); SheepEpimap — **X. Sun\*†** (co-first author and co-corresponding author); SheepCA — X. Zhang\*, **X. Sun\*** (second co-first author).
+Authorship context: SheepGTEx — **X. Sun\*** (co-first author); SheepEpimap — **X. Sun\*** (co-first author); SheepCA — X. Zhang\*, **X. Sun\*** (second co-first author).
 
-*\* Equal contribution (co-first authors) · † Corresponding author (co-corresponding author where marked).*
+*\* Equal contribution (co-first authors).*
 
 ## Scope & Architecture
 

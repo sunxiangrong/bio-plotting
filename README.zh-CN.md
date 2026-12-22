@@ -7,9 +7,9 @@
 
 沉淀自多组织遗传调控图谱（**SheepGTEx**、**SheepEpimap**）、单细胞图谱（**SheepCA**）及跨物种 Post-GWAS 研究的**发表级科研图表索引、统计质控（QA）检查清单与轻量级命令行检索工具**。
 
-作者身份：SheepGTEx — **X. Sun\***（共同第一作者）；SheepEpimap — **X. Sun\*†**（共同第一作者、共同通讯作者）；SheepCA — X. Zhang\*, **X. Sun\***（第二共同第一作者）。
+作者身份：SheepGTEx — **X. Sun\***（共同第一作者）；SheepEpimap — **X. Sun\***（共同第一作者）；SheepCA — X. Zhang\*, **X. Sun\***（第二共同第一作者）。
 
-*\* 共同第一作者 · † 共同通讯作者（标注处）。*
+*\* 共同第一作者。*
 
 ## 目录内容与职责边界
 
